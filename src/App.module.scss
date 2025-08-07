@@ -1,0 +1,36 @@
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-radius: 15px;
+	padding: 20px 30px;
+	margin: 20px;
+	background: linear-gradient(135deg, #95abf5ff, #d0aff8ff);
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+	h1 {
+		color: #374674ff;
+		margin: 0;
+		font-size: 1.8rem;
+	}
+}
+
+.button {
+	background: white;
+	color: #6e8efb;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 25px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.3s ease;
+
+	&:hover {
+		background: #f0f0f0;
+		transform: scale(1.05);
+	}
+
+	&:active {
+		transform: scale(0.98);
+	}
+}
