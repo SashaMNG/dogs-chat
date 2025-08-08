@@ -1,14 +1,14 @@
 import { configureStore } from '@reduxjs/toolkit';
-import { api } from '../../services/api';
 import authReducer from './authSlice';
+import { authApi } from '../../services/authApi'; // Импортируем authApi вместо api
 
 export const store = configureStore({
   reducer: {
     auth: authReducer,
-    [api.reducerPath]: api.reducer,
+    [authApi.reducerPath]: authApi.reducer, // Используем authApi.reducerPath
   },
   middleware: (getDefaultMiddleware) =>
-    getDefaultMiddleware().concat(api.middleware),
+    getDefaultMiddleware().concat(authApi.middleware), // Добавляем middleware для authApi
 });
 
 export type RootState = ReturnType<typeof store.getState>;

@@ -15,6 +15,17 @@
 	}
 }
 
+.authContainer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.text {
+  font-size: 1rem;
+  color: #374674;
+}
+
 .button {
 	background: white;
 	color: #6e8efb;

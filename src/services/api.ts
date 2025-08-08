@@ -1,11 +1,5 @@
 import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react'
-
-interface Post {
-	userId: number
-	id: number
-	title: string
-	body: string
-}
+import type { Post } from '../type'
 
 export const api = createApi({
 	reducerPath: 'api',
