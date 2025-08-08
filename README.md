@@ -2,7 +2,12 @@
 
 ## Стек проекта: React + TypeScript + Redux Toolkit + React Router + SCSS (модули) + Vite
 
-### Запустить проект - npm run dev
+### Запустить проект 
+npm install   # Установка зависимостей
+npm run dev   # Запуск dev-сервера
+
+### Запуск через Docker
+docker build -t posts-app . && docker run -d -p 8080:80 posts-app
 
 ### Функционал приложения
 
