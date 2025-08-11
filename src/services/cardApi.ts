@@ -1,8 +1,8 @@
 import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react'
 import type { Post } from '../type'
 
-export const api = createApi({
-	reducerPath: 'api',
+export const cardApi = createApi({
+	reducerPath: 'cardApi',
 	baseQuery: fetchBaseQuery({
 		baseUrl: 'https://jsonplaceholder.typicode.com',
 	}),
@@ -13,4 +13,4 @@ export const api = createApi({
 	}),
 })
 
-export const { useGetPostsQuery } = api
+export const { useGetPostsQuery } = cardApi

@@ -1,14 +1,16 @@
 import { configureStore } from '@reduxjs/toolkit'
 import { authApi } from '../../services/authApi'
+import { cardApi } from '../../services/cardApi'
 import authReducer from './authSlice'
 
 export const store = configureStore({
 	reducer: {
 		auth: authReducer,
 		[authApi.reducerPath]: authApi.reducer,
+		[cardApi.reducerPath]: cardApi.reducer,
 	},
 	middleware: getDefaultMiddleware =>
-		getDefaultMiddleware().concat(authApi.middleware),
+		getDefaultMiddleware().concat(authApi.middleware, cardApi.middleware),
 })
 
 export type RootState = ReturnType<typeof store.getState>

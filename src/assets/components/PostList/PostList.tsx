@@ -1,4 +1,4 @@
-import { useGetPostsQuery } from '../../../services/api'
+import { useGetPostsQuery } from '../../../services/cardApi'
 import styles from './PostList.module.scss'
 
 const PostList = () => {
@@ -9,13 +9,13 @@ const PostList = () => {
 
 	return (
 		<ul className={styles.wrapper}>
-      {posts?.map(post => (
-        <li key={post.id} className={styles.postCard}>
-          <h2>{post.title}</h2>
-          <p>{post.body}</p>
-        </li>
-      ))}
-    </ul>
+			{posts?.map(post => (
+				<li key={post.id} className={styles.postCard}>
+					<h2>{post.title}</h2>
+					<p>{post.body}</p>
+				</li>
+			))}
+		</ul>
 	)
 }
 
